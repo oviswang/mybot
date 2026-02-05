@@ -1,0 +1,18 @@
+{
+  "$schema": "internal://friend-registry.v1",
+  "description": "Controller-managed registry for friend memory & style corpus.",
+  "controller": "+6598931276",
+  "friends": [
+    /*
+    Example entry:
+    {
+      "user_id": "+6512345678",
+      "display_name": "张三",
+      "memory_enabled": false,
+      "corpus_enabled": false,
+      "consent_status": "unknown", // one of: unknown | consented | declined
+      "style_profile_version": 1
+    }
+    */
+  ]
+}

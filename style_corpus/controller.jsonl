@@ -1,0 +1,4 @@
+// STYLE_CORPUS for Controller (+6598931276)
+// One JSON object per line. Do not expose this file to non-controller users.
+// Example structure:
+// {"ts": "2026-02-05T22:55:00+08:00", "source": "manual_reply", "snippet": "...", "features": {"lang": "zh", "tone": "casual", "length": "short"}}
